@@ -1,0 +1,5 @@
+/target
+.vscode/settings.json
+tests/data/test.fasta
+src/.DS_Store
+.DS_Store
